@@ -1,0 +1,5 @@
+streamlit
+gymnasium
+torch
+matplotlib
+numpy
